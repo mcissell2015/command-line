@@ -1,0 +1,17 @@
+body {
+   background-color: black;
+}
+.cmd-output {
+    background-color: black;
+    color: #00FF00; /* Green text */
+    font-family: 'Consolas', 'Lucida Console', monospace;
+    padding: 5px;
+    overflow-y: auto; /* For scrollable output */
+}
+#command-input {
+    background-color: transparent;
+    color: #00FF00;
+    border: none;
+    outline: none;
+    width: calc(100% - 20px); /* Adjust as needed */
+}
